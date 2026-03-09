@@ -1,0 +1,176 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgb(231, 231, 231);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+
+.container_principal{
+    display: flex;
+    flex-direction: column; /* elemntele puse pe verticala*/
+    align-items: center; 
+    padding: 10px;
+    
+}
+
+.container_principal h1 {
+    color: rgb(55, 55, 55);
+    font-size: 36px; 
+    margin-top:0px;
+    margin-bottom: 15px; 
+    text-align: center; 
+    width: 100%; /*ocupa toata latimea conatinerului*/
+}
+
+.zonaDragDrop {
+    display: flex;
+    gap: 30px; 
+    align-items: flex-start; 
+}
+
+#canvas{
+    background-color: rgba(107, 107, 107, 0.3);
+    border:2px dashed rgb(28, 28, 28);
+
+}
+
+
+.container_meniu {
+   
+    padding: 20px; 
+    border: 1px solid #ccc; 
+    border-radius: 12px;
+    background-color: #f9f9f9; 
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    width: 260px; 
+    text-align: center;
+}
+.linie{
+    width:100%;
+    height:1px;
+    background-color: #ddd;
+   
+}
+#select{
+    margin-bottom:5px;
+
+}
+.hist{
+    margin-top:-15px;
+    display: flex;
+    flex-direction: column;
+}
+#histograma{
+    border:1px solid #aaa;
+    margin-top:0;
+}
+.incarcare_imagine
+{
+    padding: 20px; 
+    border: 1px solid #ccc; 
+    border-radius: 12px;
+    background-color: #f9f9f9; 
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    width: 260px; 
+    text-align: center;
+}
+
+
+/*HEADINGURILE DIN HTML */
+.container_meniu h3 {
+    font-size: 20px;
+    color: rgb(55, 55, 55);
+    margin-top: 0;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd; /* linia separatoare */
+}
+
+
+
+.efecte h3{
+    font-size: 20px;
+    color: rgb(55, 55, 55);
+    margin-top:0px;
+    margin-bottom: 8px;
+}
+.adaugareText h3{
+    font-size: 20px;
+    color: rgb(55, 55, 55);
+    margin-top:0px;
+    margin-bottom: 10px;
+}
+.scalare h3{
+    font-size: 20px;
+    color: rgb(55, 55, 55);
+    margin-top:0px;
+    margin-bottom: 10px;
+}
+
+
+.hist h3{
+
+    margin-top:0px;
+    font-size: 16px;
+    color: rgb(55, 55, 55);
+    
+}
+
+.incarcare_imagine h3{
+    margin-top:0px;
+    font-size: 16px;
+    color: rgb(55, 55, 55);
+}
+
+
+
+/* BUTOANE */
+#btn6{
+    margin-top:15px;
+}
+#btn5{
+     margin-top:15px;
+}
+#btn0{
+    margin-top:15px;
+}
+.butoane{
+    display: flex;
+    flex-direction: column; 
+    gap: 5px; 
+    margin-top: 15px; 
+}
+#btn0,
+#btn6,
+#select,
+#btn5,
+#btn4,
+#btn3,
+#btn1, 
+#btn2{
+    width: 100%; 
+    color:black;
+    background-color: rgb(255, 251, 218);
+    font-weight: bold;
+    font-size:16px; 
+    padding:10px;
+    border-radius: 10px;
+    border:2px solid rgb(55, 55, 55);
+    transition: 0.5s ease;
+}
+/*TRANZITII BUTOANE */
+#btn0:hover,
+#btn6:hover,
+#btn5:hover,
+#select:hover,
+#btn4:hover,
+#btn2:hover,
+#btn1:hover,
+#btn3:hover{
+    transform:scale(1.05); 
+    box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.3);
+}

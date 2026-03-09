@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="4_1096_SIMON_Georgiana.css">
+        
+    </head>
+
+    <body>
+        <div class="container_principal"> 
+            <h1>EDITOR IMAGINI</h1>
+            
+            <div class="zonaDragDrop"> 
+                <canvas id="canvas"></canvas>
+                <div class="hist">
+                <h4>HISTOGRAMA IMAGINII</h4>
+                <canvas id="histograma" width="256" height="100"></canvas>
+                </div>
+                <div class="incarcare_imagine">
+                    <h3>INCARCA O IMAGINE</h3>
+                    <div class="linie"></div>
+                    <input type="file" id="fileInput" accept="image/*">
+                    <button id="btn0">Incarca o imagine</button>
+                </div>
+                <div class="container_meniu"> 
+                    <h3>MENU</h3> 
+                    <div class="butoane">
+                        <button id="btn1">Salveaza</button>
+                        <button id="btn2">Aplica crop</button>
+                        <button id="btn3">Sterge selectie</button>
+
+                        <div class="linie"></div>
+
+                        <div class="efecte">
+                            <h3>ALEGE UN EFECT</h3>
+                            <select id="select">
+                                <option value="grayscale">Grayscale</option>
+                                <option value="brightness">Brightness</option>
+                                <option value="darker">Darker</option>
+                                <option value="vintage">Vintage</option>
+                                <option value="inversare-culori">Inversare-culori</option>
+                            </select>
+                            <button id="btn4">Aplica efectul ales</button>
+                        </div>
+                       
+                        <div class="linie"></div>
+
+                        <div class="adaugareText">
+                            <h3>ADAUGA UN TEXT</h3>
+                            <input type="text" id="textInput" placeholder="scrie...">
+                            <input type="number" id="textSize" value="30" min="10" max="100">
+                            <input type="color" id="textColor" value="#000000">
+                            <button id="btn5">Adauga textul</button>
+                        </div>
+                        <div class="linie"></div>
+
+                        <div class="scalare">
+                            <h3>SCALEAZA IMAGINEA</h3>
+                            <input id="newHeight" type="number" placeholder="Inaltime noua...">
+                            <input id="newWidth" type="number" placeholder="Latime noua...">
+                            <button id="btn6">Aplica scalarea</button>
+                        </div>
+                    </div>
+                </div>
+
+               
+                
+            </div>
+           
+        </div>
+    </body>
+
+    <script src="4_1096_SIMON_Georgiana.js"></script>
+</html>
